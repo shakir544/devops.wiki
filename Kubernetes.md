@@ -11,3 +11,12 @@ systemctl status docker
 ```
 /var/logs/systemlog
 ```
+### How to delete/kill a pod in kubernetes ? (Pod gets restarted even after deleting)  
+1. Get the deployments 
+```
+kubectl get deployments
+```
+2. Kill the deployments 
+```
+kubectl delete deployment <deployment_id> 
+```
